@@ -12,5 +12,5 @@ def base_url():
     """ทับ fixture ชื่อเดียวกันของ pytest-playwright"""
     # TODO (6) ชั่วโมงที่ 9 ขั้นที่ 8: ทำให้ URL มาจากข้างนอกได้
     #          เพื่อให้ CI ส่งค่า BASE_URL เข้ามาได้ โดยไม่ต้องแก้โค้ดเทสต์แม้บรรทัดเดียว
-    return return os.getenv("BASE_URL", LOCAL_APP)
+    return os.getenv("BASE_URL", LOCAL_APP)
 
